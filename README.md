@@ -81,18 +81,6 @@ Configurateur de café permettant de personnaliser une commande.
 
 ---
 
-## 📊 Statistiques GitHub
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=amiamuo7186&show_icons=true&hide_border=true&theme=default)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=amiamuo7186&layout=compact&hide_border=true&theme=default)
-
-</div>
-
----
-
 ## 📫 Contact
 
 N'hésitez pas à me contacter pour échanger, collaborer ou partager des opportunités.
