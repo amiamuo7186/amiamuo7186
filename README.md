@@ -86,7 +86,7 @@ Configurateur de café permettant de personnaliser une commande.
 N'hésitez pas à me contacter pour échanger, collaborer ou partager des opportunités.
 
 - GitHub : [amiamuo7186](https://github.com/amiamuo7186)
-- LinkedIn : [Mon profil LinkedIn](www.linkedin.com/in/oumaima-boushma-728605302)
+- LinkedIn : [Mon profil LinkedIn](https://www.linkedin.com/in/oumaima-boushma-728605302)
 
 ---
 
